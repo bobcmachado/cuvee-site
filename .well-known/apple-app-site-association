@@ -1,0 +1,13 @@
+{
+  "_comment": "Hospedar em https://cuveeapp.vin/.well-known/apple-app-site-association, servido como application/json, sem redirecionamento. Team ID R57SQT2V3N, o mesmo do projeto. Conferir no portal quando a conta paga existir.",
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["R57SQT2V3N.com.bobmachado.cuvee"],
+        "components": [
+          { "/": "/mesa/*", "comment": "Convites da Mesa" }
+        ]
+      }
+    ]
+  }
+}

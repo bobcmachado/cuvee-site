@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!-- A página de fallback da Mesa: quem abre o link sem o app cai aqui.
+     Estática, sem JavaScript, pronta para hospedar na raiz do domínio em
+     /mesa/. Quando o domínio existir, o link universal abre o app em quem o
+     tem, e esta página convida quem não tem. -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cuvée — Mesa</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0; padding: 48px 24px; text-align: center;
+    font-family: -apple-system, "SF Pro Text", "Segoe UI", sans-serif;
+    background: #FBF8F5; color: #1C1215;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: #1C1215; color: #FBF8F5; }
+  }
+  .glass { font-size: 64px; }
+  h1 { font-family: Georgia, serif; font-style: italic; letter-spacing: 1px;
+       color: #C9A227; font-weight: 600; margin: 8px 0 32px; }
+  h2 { font-size: 28px; margin: 0 0 12px; }
+  p  { max-width: 28em; margin: 0 auto 12px; line-height: 1.5; opacity: 0.8; }
+  .en { margin-top: 40px; font-size: 14px; opacity: 0.6; }
+  .badge { display: inline-block; margin-top: 32px; padding: 14px 28px;
+           background: #9A3352; color: #fff; border-radius: 12px;
+           text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+  <div class="glass" role="img" aria-label="taça de vinho">🍷</div>
+  <h1>cuvée</h1>
+  <h2>Você foi convidado para uma Mesa</h2>
+  <p>Uma prova de vinhos às cegas. As garrafas estão numeradas,
+     ninguém sabe qual é qual, e a revelação acontece no fim.</p>
+  <p>Para dar suas notas, abra este convite no iPhone com o Cuvée instalado.</p>
+  <a class="badge" href="https://apps.apple.com/app/cuvee">Baixar o Cuvée</a>
+  <p class="en">You were invited to a blind tasting. Open this invitation on an
+     iPhone with Cuvée installed to rate the wines — the reveal comes at the end.</p>
+</body>
+</html>
